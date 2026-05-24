@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Purrfect Dash</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+<canvas id="gameCanvas"></canvas>
+
+<div id="hud">
+  <div class="hud-panel">
+    <div class="label">Score</div>
+    <div class="value" id="score-val">0</div>
+  </div>
+  <div class="hud-panel" id="lives-panel">
+    <span class="heart" id="h1">❤️</span>
+    <span class="heart" id="h2">❤️</span>
+    <span class="heart" id="h3">❤️</span>
+  </div>
+  <div class="hud-panel">
+    <div class="label">Best</div>
+    <div class="value" id="best-val">0</div>
+  </div>
+</div>
+
+<div id="combo-banner">🔥 x<span id="combo-num">2</span> COMBO!</div>
+
+<div id="powerup-indicator">
+  <div class="pu-badge" id="pu-magnet">🧲 Magnet</div>
+  <div class="pu-badge" id="pu-shield">🛡️ Shield</div>
+  <div class="pu-badge" id="pu-boost">⚡ Boost</div>
+</div>
+
+<div id="overlay">
+  <div class="overlay-title">🐱 Purrfect Dash</div>
+  <div class="overlay-sub">Dash across rooftops! Collect yarn & fish, dodge the dogs!</div>
+  <div class="overlay-score" id="final-score" style="display:none"></div>
+  <div id="high-score-label"></div>
+  <button class="play-btn" id="play-btn">▶ Play Now</button>
+  <div id="controls-hint">SPACE / TAP to jump · Double-jump allowed!</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
